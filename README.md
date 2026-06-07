@@ -1,6 +1,6 @@
 # SpotifyDL
 
-Browse your Spotify Liked Songs and download them as MP3s from YouTube.  
+Browse your Spotify Liked Songs and download them as MP3s from SoundCloud.  
 Runs entirely on your machine — no external services, no subscriptions.
 
 ---
